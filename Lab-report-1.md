@@ -42,7 +42,6 @@ Step 4.) We used a function generator hooked to an oscilloscope to measure or ca
 **Test Results**
 
 
-
 **Discussion**
 
 Overall, while doing this lab, we got values that were very close to the measured values. For the resistors and Capacitors, both DMM’s were accurate. Only 1 time with the generic DMM did we get a value that was not close to the actual value. 
