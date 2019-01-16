@@ -1,4 +1,4 @@
-Lab 1- Well equipped 
+![](https://github.com/kfri223/BAE305-Sp19-Lab1/blob/master/Screen%20Shot%202019-01-16%20at%204.42.33%20PM.png)Lab 1- Well equipped 
 By: Katelyn Rice and Collin O'Donnell
 
 **Summary:** The purpose of this lab was to help us become more comfortable using the equipment and technologies present in this course. During this lab, we used resistors, capacitors, breadboards, oscilloscopes, function generators, etc. We used these materials in order to calculate data and generate signals. 
