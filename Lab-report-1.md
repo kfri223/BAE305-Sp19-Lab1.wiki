@@ -17,9 +17,13 @@ Step 3.) Using the DC current power supply, we read three different values of V1
 Step 4.) We used a function generator hooked to an oscilloscope to measure or calculate the amplitude of our 2kHz sine waves in three different ways. 
 
 **Test Equipment**
+
 Function generator
+
 Oscilloscope
+
 Direct current power supply
+
 Digital multi-meters
 
 **Test Procedures**   
